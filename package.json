@@ -15,13 +15,13 @@
     "hooks:install": "lefthook install"
   },
   "devDependencies": {
-    "@types/bun": "1.4.4",
-    "lefthook": "2.2.2",
+    "@types/bun": "1.4.5",
+    "lefthook": "2.2.4",
     "oxfmt": "0.80.0",
-    "oxlint": "1.93.0",
+    "oxlint": "1.95.0",
     "typescript": "7.0.2"
   },
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "trustedDependencies": [
     "lefthook"
   ]

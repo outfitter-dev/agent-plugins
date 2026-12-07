@@ -2,28 +2,35 @@
   "schemaVersion": 1,
   "repository": "anthropics/skills",
   "sourceRoot": "skills/claude-api",
-  "commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
   "selectionSha256": "006d57534a7ab5c7475a80beb853608ef0e94626951fd289281f8d025ad4118c",
   "files": [
     {
       "path": "curl/managed-agents.md",
-      "sha256": "faa7dd3d83cfd32d1faabb13fee5902e041285579b00256f17fd21681ed3ff2a",
-      "gitBlobSha1": "3c64df0d89af4802f81452f34ebb9bc0bc5f299f",
-      "bytes": 10788,
+      "sha256": "34bca185990673ace89408c1a28faa8844f4cc631e5c129aa874de509afb8976",
+      "gitBlobSha1": "77b991d4644b8f37bfc740fb4b6fed73092cc5da",
+      "bytes": 11008,
       "reason": "selected"
     },
     {
       "path": "go/managed-agents/README.md",
-      "sha256": "0343be8d49f94687fe5e068ad69d9e05253b408e7bcd0e230b39924f6404facc",
-      "gitBlobSha1": "7eb8c5f0a908a06ee39ebadc92a5a22c22dd3902",
-      "bytes": 22460,
+      "sha256": "4f10d388a0793c1cc24f6524c66fa5fb7d10de5d2bbcbd5920cdcdf9d7e109ff",
+      "gitBlobSha1": "91847e49eb27bc3d97d96cc26da0a831c634e59a",
+      "bytes": 20805,
       "reason": "selected"
     },
     {
+      "path": "java/claude-api/opentelemetry.md",
+      "sha256": "939edd41104bf18b85e83ffef6b6fdb46b72169a99ab0ba654497a6cf93c9fff",
+      "gitBlobSha1": "08a4cc5895dcddeddbf49d10b5737116425222c3",
+      "bytes": 2692,
+      "reason": "dependency"
+    },
+    {
       "path": "java/managed-agents/README.md",
-      "sha256": "ba2a845898b302dc78b5354aa8f34ae4fc2c2ea41d12aa7d0440db59ee004e0c",
-      "gitBlobSha1": "f212275486c1912fa20469f1221b2ed84dc8e631",
-      "bytes": 20465,
+      "sha256": "af6ceec70672bcee4940e650882f2859d8488c79359b83ecb277990a7887e274",
+      "gitBlobSha1": "7b491c7f63fd49190c64e24611f4afa7e385cdc7",
+      "bytes": 19530,
       "reason": "selected"
     },
     {
@@ -35,45 +42,52 @@
     },
     {
       "path": "php/managed-agents/README.md",
-      "sha256": "2f9ada8a85098a7a4a7265c29fadb74d695a33bf19bc6d5df3a2c275b4a535b2",
-      "gitBlobSha1": "0117f4211a6a29205549795aa2a8fb8e158efeba",
-      "bytes": 16555,
+      "sha256": "8fef06b868ed3e6d262d3dbb6b5c0cd17388b2bf90dafab51034319cf048429d",
+      "gitBlobSha1": "2712512fc211f91317d7c672178d2a4e7dfee1ab",
+      "bytes": 16495,
       "reason": "selected"
     },
     {
       "path": "python/claude-api/README.md",
-      "sha256": "284fbc6408809afd27288da95c5fb32daa48bd77518cd5fd4e973cc05363eaa8",
-      "gitBlobSha1": "3d4f61468bcb46039fdd749c3eb2a7606aacc1da",
-      "bytes": 20623,
+      "sha256": "8ce080bd93c18b5037017597aa6e19ef440f07f4d1c804ba3625ea916cc971b9",
+      "gitBlobSha1": "c5d0eeca547e6204d6e87dac64e9192c2db53c5a",
+      "bytes": 19697,
       "reason": "dependency"
     },
     {
       "path": "python/claude-api/sdk-upgrade.md",
-      "sha256": "f7c5651b21dd6fd5651935415d907fa0a369736f3055d50edb3d236ea016527c",
-      "gitBlobSha1": "bff43ab37fad6ab7484fd9e53bb7402657faacf0",
-      "bytes": 28760,
+      "sha256": "a67b4450842724d8c5b8435b8307ee32114cbaa266068de02e786227beef8956",
+      "gitBlobSha1": "d92dd561ef46a683f1ca572a87a3d28dc4202609",
+      "bytes": 29391,
       "reason": "dependency"
     },
     {
       "path": "python/claude-api/tool-use.md",
-      "sha256": "548dcc4bd2a36e8b90cec446f9b0b7917d2d75a085c7c2603b28c840bd621621",
-      "gitBlobSha1": "3aaa8497bcd301dc39c3f8b20da9b6586885eb63",
-      "bytes": 21411,
+      "sha256": "f36c5002bd2e37bf20c2436fbf523be29dbecc1838df20131d7a4541fb4d6c44",
+      "gitBlobSha1": "0bc321b0cea4283c9198fe5b136b3f8a83b7dcc6",
+      "bytes": 21575,
       "reason": "dependency"
     },
     {
       "path": "python/managed-agents/README.md",
-      "sha256": "82b6e5847027b0ffe5976116e5c249a58e9e2781eb09e914a81ee2f9eb970245",
-      "gitBlobSha1": "25f37e3fd2c57bf0fa582c04d6c7be08f2f559cb",
-      "bytes": 14823,
+      "sha256": "eb08b1f9a803bd3d8e2aed4aa785d226750ab3feeda2359c4aedc9de829fe02f",
+      "gitBlobSha1": "797721fc3855bd89bdbde459201a85f301b78081",
+      "bytes": 15004,
       "reason": "selected"
     },
     {
       "path": "ruby/managed-agents/README.md",
-      "sha256": "729ba22b8711a09192006d169098f16b933dd124ff36421772e4334d862306ab",
-      "gitBlobSha1": "f293db0276a0f88480a5d22c953dfe6a76467fdc",
-      "bytes": 12201,
+      "sha256": "45176bf399974dad35b22c221b1790260f8e67376e9724ccc55678eb8f71d4c5",
+      "gitBlobSha1": "c44496267a43d240792dc8a7355c4e858485e247",
+      "bytes": 12306,
       "reason": "selected"
+    },
+    {
+      "path": "shared/admin-api.md",
+      "sha256": "b1e457cfdc3eb6ac8ea079c07db45027d6de491a9aff01b4db2a5dc0b120aea8",
+      "gitBlobSha1": "72031db4380a0e23caaca46ecaa6e570163fab74",
+      "bytes": 23176,
+      "reason": "dependency"
     },
     {
       "path": "shared/agent-design.md",
@@ -84,58 +98,65 @@
     },
     {
       "path": "shared/anthropic-cli.md",
-      "sha256": "2baa725ea0248ab7d98dcb218f09e5eb22f768006ad28f4d5011b4975b4d500e",
-      "gitBlobSha1": "13911dadc87be8d3829ad9a9cba53d33dbe06b22",
-      "bytes": 23999,
+      "sha256": "24f8b53cf304de2f54f33c8a954d2f33cdf62a594e6bd9a7833b619487d10d1b",
+      "gitBlobSha1": "edba9f17c69fea5ca507dbbb90eeae31bbc28aa4",
+      "bytes": 26184,
       "reason": "selected"
     },
     {
+      "path": "shared/api-version-migration.md",
+      "sha256": "fb7a0933dba63c310aad1fdc5621c87c9f3c9ab757a46946101b35a78e52a400",
+      "gitBlobSha1": "e73b35df38f106c11a98e185d263b9c413526979",
+      "bytes": 36759,
+      "reason": "dependency"
+    },
+    {
       "path": "shared/claude-platform-on-aws.md",
-      "sha256": "dec03193c61909167846c0526a4feacf011578b5e7ee29f76378141315cf97f5",
-      "gitBlobSha1": "f2a9f84f2b63b553b4af7af2fddaae129247db06",
-      "bytes": 4420,
+      "sha256": "a61d3ac3a8f5f967b5de88055a5f45ddc7ba57c7d611d97596dbf38cec73f71a",
+      "gitBlobSha1": "c845b6a4ec3b9d00e53d6a783d2abbd4b598187b",
+      "bytes": 5069,
       "reason": "selected"
     },
     {
       "path": "shared/cost-optimization.md",
-      "sha256": "d0107a954e9059f43c0aaac07ac1f8a9f5aa0a898834d3d983d623e5976e051b",
-      "gitBlobSha1": "f69f9d28880b6aa56ac33aa2f6987586c5ad7f74",
-      "bytes": 58448,
+      "sha256": "540831db5d644938c82b1a01fd9b990e402c6d2d80f871af4ea27f43cff11d2a",
+      "gitBlobSha1": "4c4d14bb52224b5840d6c2d0c742d5eae8aa6e5f",
+      "bytes": 61373,
       "reason": "dependency"
     },
     {
       "path": "shared/error-codes.md",
-      "sha256": "1abf8dcc262732f7ee5e4c58d1909fbb0722ac12e1b957bffdf64f28fde9e4d2",
-      "gitBlobSha1": "f2d63f962bb522b7faac478cd3b21f81d2388e3f",
-      "bytes": 20796,
+      "sha256": "68d85a2dd58958ca21f6b6350e80021d83751809995ac800e5beecf1a79086f8",
+      "gitBlobSha1": "67beb47199d6416b916373f07fa49e364a6b9b36",
+      "bytes": 22627,
       "reason": "selected"
     },
     {
       "path": "shared/evals/build-eval.md",
-      "sha256": "c8f6ae960867f6b3b35557aec75361553888ae7168f268365444bf6a4e09a5d7",
-      "gitBlobSha1": "ba875b712ba63135c60aaba4710bf84681ddf34b",
-      "bytes": 54835,
+      "sha256": "62e7eee1d970d6eb417391a05de1064f48352bb64eab9121dbd0594d03d21627",
+      "gitBlobSha1": "9bfb04f5d26caf2103c5cb26ebdee1dd9012bb50",
+      "bytes": 55147,
       "reason": "dependency"
     },
     {
       "path": "shared/evals/cost-hillclimb.md",
-      "sha256": "dd46a354fed24d96c7f9acf42f9da64f5cceaa797949662d82374fd2cf7a3515",
-      "gitBlobSha1": "d929871e2663848dbf0872825d053c9e73efb938",
-      "bytes": 31711,
+      "sha256": "ed930c960c16c3ff5719eda917cfc789eb00108d9c6024a90793e4340cfa2783",
+      "gitBlobSha1": "19eed817344d4e0be90a5b5afc31762820d0cdde",
+      "bytes": 31933,
       "reason": "dependency"
     },
     {
       "path": "shared/evals/eval-audit.md",
-      "sha256": "a013f8eb0452c51c5a31860df0fb47219dcdb4da507092fc98867225095026ba",
-      "gitBlobSha1": "bc277162f32f11c98639621d94c4a3b90ce6d33d",
-      "bytes": 27892,
+      "sha256": "d2c66766ceeb0dab07a715b401f1ff7697f00dae2bee3927303f2d88dd1a44d4",
+      "gitBlobSha1": "fe00c9115831ec9d00b06d633631607f03eec533",
+      "bytes": 28037,
       "reason": "dependency"
     },
     {
       "path": "shared/evals/eval-hillclimb.md",
-      "sha256": "315ae8540ebaeb9f1d7de5efa49625e6137ead255dc3a545b63393df89375588",
-      "gitBlobSha1": "7e16832bef17a195ee87da35a4fd4df1b6fc9264",
-      "bytes": 69153,
+      "sha256": "b1d5b89d741d3b2cf9172ded0e6371815fab852e793f3328b1be2ccbcbb8c02a",
+      "gitBlobSha1": "d8f78bf721f87fe63067d8beadd668a3877693b2",
+      "bytes": 70926,
       "reason": "dependency"
     },
     {
@@ -147,9 +168,9 @@
     },
     {
       "path": "shared/evals/report/runner-scaffold.mjs",
-      "sha256": "c3a87ba4b94b3018b83c075d5148ba7760580aa447699d513d45ab55b82a531a",
-      "gitBlobSha1": "2f0220b41b4b30eb12606aa7ff95a9fee2f6e924",
-      "bytes": 33142,
+      "sha256": "cd0fd4e56438805c8a7cda23f7fa6ce798868a3b9cfe153087c81c066043314d",
+      "gitBlobSha1": "f80c71085112f34755b9e1142408113e006974c8",
+      "bytes": 33926,
       "reason": "dependency"
     },
     {
@@ -160,108 +181,157 @@
       "reason": "dependency"
     },
     {
+      "path": "shared/google-cloud-anthropic-managed.md",
+      "sha256": "5e9f219e1dc89ed11c210a4ad23fee3e7a22c556dd450cae33241caf37e05d91",
+      "gitBlobSha1": "ad4f17a9d56ad3f2ab904d9257f36da7bcdb29e0",
+      "bytes": 9534,
+      "reason": "dependency"
+    },
+    {
+      "path": "shared/harness-audit.md",
+      "sha256": "955df669fc73305b43e3972fa39b7bd34c6c6098d3e1603a29a3a86e6414bb55",
+      "gitBlobSha1": "8afa439748e7cf8a1f8754cc2b58b0c6f911a597",
+      "bytes": 76484,
+      "reason": "dependency"
+    },
+    {
+      "path": "shared/latency-optimization.md",
+      "sha256": "031db9d7b9a322fc727952a7ee0c5f33fa2ca9287fadf8ec99a4d84c1ba6834c",
+      "gitBlobSha1": "dcea39c812ee9bc3f58ec4fdf80e67fdab8b5dd3",
+      "bytes": 35595,
+      "reason": "dependency"
+    },
+    {
+      "path": "shared/latency-optimization/latency_probe.py",
+      "sha256": "4820cd8b889f5013b1a3678302fcd1a90977eb0a97fa4a61f2885b97b47c2766",
+      "gitBlobSha1": "58e1b78483ff316f8fabba7a18a4d54bca1ef006",
+      "bytes": 61961,
+      "reason": "dependency"
+    },
+    {
+      "path": "shared/latency-optimization/levers.md",
+      "sha256": "f7238f1e44b0fac70f1df8c08505c14616ae5d93165e120b5ea8f5b97b4df092",
+      "gitBlobSha1": "8ffb9571bd4e94fa79ea3fec0bf5e5da2c2ad45f",
+      "bytes": 25510,
+      "reason": "dependency"
+    },
+    {
+      "path": "shared/latency-optimization/measuring.md",
+      "sha256": "1e15d5be910f8a0f900777e5ef1c019c580ce95f8997b054b18e405b05027345",
+      "gitBlobSha1": "4c03ba3715ca74d771339e692d60eb200ab76012",
+      "bytes": 20732,
+      "reason": "dependency"
+    },
+    {
+      "path": "shared/latency-optimization/search.md",
+      "sha256": "3fb01e8cc93dc71bc70226506b7ad21734ea528190e7290d8a0e041239ffe903",
+      "gitBlobSha1": "71521179776b3a3dd268f09fb00168c5d337042c",
+      "bytes": 16898,
+      "reason": "dependency"
+    },
+    {
       "path": "shared/live-sources.md",
-      "sha256": "cc82c88587c861919557598df0421ea7e8cec683f63adead997a0170dc78732b",
-      "gitBlobSha1": "d0693be9bf69673c1737d95ce59e8511a7e29d3a",
-      "bytes": 17732,
+      "sha256": "6ff86dc6ceb81910e1431412998e8c941fb633014abcf093563336dafd2eb5db",
+      "gitBlobSha1": "a036ca78b0ec7a85177a31ae923197460b81260e",
+      "bytes": 25272,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-api-reference.md",
-      "sha256": "efd84dc8a17a2842965c775a905b17fa94cf762cc544df81e708f3aa7a89ae7b",
-      "gitBlobSha1": "bafed57da6956e04d891b96c5a4fe36e46985141",
-      "bytes": 35296,
+      "sha256": "5ddd37238446a7214553bd988d4c3f49d844640ff2af16f8686bc9e8b0e02a2a",
+      "gitBlobSha1": "57e24cae8f77c73203c52b546463e9beec17dbd1",
+      "bytes": 35451,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-client-patterns.md",
-      "sha256": "e9cf54ca98a9cdd7dba0f51acfedfc1b0f160bad243e39f338ff39d4bf5bf823",
-      "gitBlobSha1": "99a349bae41e11ac20edbde5e14b885bacf413d2",
-      "bytes": 12095,
+      "sha256": "f9aabab6a54f2e867e9963000396e405b7f3d1a7a028ebfea5c7a929711e3f6e",
+      "gitBlobSha1": "fbeb7903aa3c86ce10d955afc8feb219476d7f99",
+      "bytes": 12320,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-core.md",
-      "sha256": "b1e7f90f644ef3333bc2c8407ba17410cf672314868474c73242ac969e22007f",
-      "gitBlobSha1": "431dd2968ffe7af9a3df4adc298b7f5820b68b6b",
-      "bytes": 33515,
+      "sha256": "26ffa0b9282539909c5a9687c8ac1b126910853470ebd9b084f1a172bbdbee69",
+      "gitBlobSha1": "f69f1a014322e68346076493f5aae38a3a956e15",
+      "bytes": 33774,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-environments.md",
-      "sha256": "227e52e6a3d1c967c68912738ff184a97d1f4cd019c6a7bc7cd90c9b9857e5a5",
-      "gitBlobSha1": "70cee556d5124244ae5998369cec3e3d0737ed4c",
-      "bytes": 14234,
+      "sha256": "e45fcc3e1e831e6b2b6281ffc6d820e17296be46bf5f80a4501a6a754bd536bf",
+      "gitBlobSha1": "5ac5cc0deaf3871d13c163f566a883995bce7058",
+      "bytes": 14387,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-events.md",
-      "sha256": "3c5edc1428bc4b9cff1ebf01cecffaff3ef1650c19afa48c616fcd05b9586e03",
-      "gitBlobSha1": "07b62eb6571f885713fbcdc465ce91af56e5386a",
-      "bytes": 26015,
+      "sha256": "579380f289ddce2db67ad9988a7903863267e247b46a19b74e46098411350824",
+      "gitBlobSha1": "ff9464a4793c1c11016ed59d7b4f9b137d8a6147",
+      "bytes": 26071,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-memory.md",
-      "sha256": "0dec5641630f97629ea75bbbe5c2bced861f9c16b0572a68c901849ea4d00bcb",
-      "gitBlobSha1": "3c89bd781c1f42f10e8924ff661112fee6c1203f",
-      "bytes": 11362,
+      "sha256": "02b4f44cbef5130924bf361b2572164f82aba1490ff8b77aa957fe367b69589c",
+      "gitBlobSha1": "402dbfb0627aeec840409210123f7a736aad39e4",
+      "bytes": 11610,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-multiagent.md",
-      "sha256": "f3d03cc910064cf419c80ce79c5fe62abde127467deea55491b447a07953a06b",
-      "gitBlobSha1": "a62973e38aa3bd9f13d2962591a792d93bcac75d",
-      "bytes": 66616,
+      "sha256": "567fcf1f6d04ecc15fcb27d8a2cb7912b005068d81a8119928c6066d84899aa1",
+      "gitBlobSha1": "e92df11768ddba18bb8ba823f9b8ba5e292546f6",
+      "bytes": 75277,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-onboarding-from-quickstart.md",
-      "sha256": "e37628c5639786a7868acfed4be0e25678b69b7d13a9aced03d74deebe042342",
-      "gitBlobSha1": "b66d076a622febeccfcba1bc02e49f0915e45227",
-      "bytes": 19798,
+      "sha256": "4f8d226d4eece24eee1262e0abfc25d5b5f502c39b6fc40e17be452006b72cb6",
+      "gitBlobSha1": "e050a32491e462744838d00a09212043a0e10c1e",
+      "bytes": 19835,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-onboarding-from-url.md",
-      "sha256": "b6c49289186d7cc521c995ba88fa916b65433101b2b3e9bf3c9add94ad87fa34",
-      "gitBlobSha1": "c9ee7a224b8fcd0aaf9e193b0ef7e01f7abe8801",
-      "bytes": 32707,
+      "sha256": "a9dace86f0d552bf250d5db0301a1bfad3b4a305008aab25987da3720ca6c012",
+      "gitBlobSha1": "72343771c3ee0fcc9fbc500b68e7e6aa6765fc84",
+      "bytes": 37391,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-onboarding.md",
-      "sha256": "025683a9ee3db081d8a6978980349ce68d1df316d0c5aea31ae12438907208c9",
-      "gitBlobSha1": "a8619d167d5a2b78274d4bbb36961e6c70ce6394",
-      "bytes": 16787,
+      "sha256": "29c01470156a53de71b46bff14a5582c6744b22b5e7914b5de69ef4352719b24",
+      "gitBlobSha1": "584735aa905db8ec074c853bf49a499a81ce3516",
+      "bytes": 17188,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-outcomes.md",
-      "sha256": "a516c6bf6a6a76f7f5ef83ec80895efd5de718e8f9418b57c705ce151afc5afe",
-      "gitBlobSha1": "b5b2fe800394a971a28a8a086a674faba6f65f54",
-      "bytes": 8960,
+      "sha256": "d36e1703b5d4f72c3e5463437699b0057ff18b4d915ba255742571a7e787821e",
+      "gitBlobSha1": "e8080c35fb02c0c2dee77b611d8ee492ce2cd847",
+      "bytes": 8957,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-overview.md",
-      "sha256": "abcbdc29435c07be4749e21f005ed51f45942af03fa0bdcdeb18ebfa38c6a6f8",
-      "gitBlobSha1": "f9888171694b574e8d80c28d9e2b015f3b660fc8",
-      "bytes": 14571,
+      "sha256": "addfe47cf8065aeb812dbd6d13c13fa066df760538acbc5378014c2a0b0ddaab",
+      "gitBlobSha1": "de3fbf9399ef16cc1406556ee091f2049457ad70",
+      "bytes": 14924,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-quickstarts/bug-hunter.md",
-      "sha256": "9afd40ef3e1bca9e1cc4c6655d314127cec0b4dcff0e12f6016508c134954248",
-      "gitBlobSha1": "9e6a3d2ea7e694ce6c8459b7b3959d112f6426f3",
-      "bytes": 8096,
+      "sha256": "30939fb9ebc72a950e5fc25ff0d388c8551caf0586b22e2d652ba57f44b0e131",
+      "gitBlobSha1": "1ad643731eda7ee07febd5eb6d25ce6b7feffa37",
+      "bytes": 8132,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-quickstarts/contract-tracker.md",
-      "sha256": "312ee5f886de59b6db4603d2df9766d66285db36973656c5b9ff0bcc1ed02279",
-      "gitBlobSha1": "44b0d20362632cf6de19ddb05e286d652154beb7",
-      "bytes": 1806,
+      "sha256": "ac389ddbb8359d7e9b35ec8c665f2dfa9ebb1cc319c52b922364384728f85536",
+      "gitBlobSha1": "373ab7171f52604ff1f10b5c41bcf088151a912c",
+      "bytes": 1917,
       "reason": "selected"
     },
     {
@@ -279,13 +349,6 @@
       "reason": "selected"
     },
     {
-      "path": "shared/managed-agents-quickstarts/explainer-video-maker.md",
-      "sha256": "c2570c5e14d51c5caa77646ac417d18619d34a27cc94dc72cf020c698f2803f3",
-      "gitBlobSha1": "55e97797cecfd8c905e12824ee3464aa79adb37d",
-      "bytes": 4886,
-      "reason": "selected"
-    },
-    {
       "path": "shared/managed-agents-quickstarts/field-monitor.md",
       "sha256": "f17f26eee0109f4172134c5bea5761c52b8459e44ae03608c701cd3492f4a3af",
       "gitBlobSha1": "79268b6c4b552850bc69597a6ad925e5aa378e2b",
@@ -294,37 +357,37 @@
     },
     {
       "path": "shared/managed-agents-quickstarts/incident-commander.md",
-      "sha256": "badd3622ffab0798ab44a55189f47e95c107107ce57eda9fa5357b1aded8fb2a",
-      "gitBlobSha1": "d91edb8597e48c8cfd9001c7dd8905e7e2c62b58",
-      "bytes": 1723,
-      "reason": "selected"
-    },
-    {
-      "path": "shared/managed-agents-quickstarts/performance-tuner.md",
-      "sha256": "922396e14b569bc98a7bdde34d10890cc81c5184e81971e6c9be108d191dd639",
-      "gitBlobSha1": "b61d8e45a3170f0d17c7d6a0ea0c7dcdd3bdd586",
-      "bytes": 11394,
+      "sha256": "96ace7f3f76e26c5f4b8ab49de814af3605825eb40cb8f7e71c4e8d400340910",
+      "gitBlobSha1": "ddeb5c9859594b1fb4b0a70ce0b3a5ff5c701d10",
+      "bytes": 1831,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-quickstarts/sprint-retro-facilitator.md",
-      "sha256": "8b5ed9895feb1ade54578a270493c63d0f57b3bb0fbc2eafcfa2e87d3130fa75",
-      "gitBlobSha1": "1d7a11a325b12adaf2d2a79f8a9a100df9b3dbb9",
-      "bytes": 2091,
+      "sha256": "3da107720e701a8647d0c4fb2d1c2cf8e5543486ef4e0270f620052cd3cf840a",
+      "gitBlobSha1": "e9e0bc4a94485246491f62ea41cf87b1f708b315",
+      "bytes": 2199,
+      "reason": "selected"
+    },
+    {
+      "path": "shared/managed-agents-quickstarts/stock-watchlist-scanner.md",
+      "sha256": "03104f407e73c6d6f4e884189f938716bad39b872cc3dbc467820cefb2de2e1a",
+      "gitBlobSha1": "813a193d60a107dc8d77cb5048a1c80b0942e3c3",
+      "bytes": 5447,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-quickstarts/structured-extractor.md",
-      "sha256": "c278074c8c48d35fc6c68ed32eaa8704cae73a8e74035fd1d4a6abdcb9bd0fbd",
-      "gitBlobSha1": "0f33adfe90087d93020b6261499a636d460330ad",
-      "bytes": 1541,
+      "sha256": "6f2629f28f24def303111d38a8fedd16ebcfd3ef501c676843b3336deef8fcec",
+      "gitBlobSha1": "05a0d8d0eb79efa75a3c38e6d7416b40a3557bec",
+      "bytes": 1649,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-quickstarts/support-agent.md",
-      "sha256": "da75c50edf207f5ef468fbbbfc2e77d56e7d906a6c2cda28756f896195e171c5",
-      "gitBlobSha1": "79eb2519e8a7b8f92433d5781a9e685d88bd98ca",
-      "bytes": 1481,
+      "sha256": "39e38a7f59e60b3f2d6dda1d040309247d34d9827bac42d8b4c298023632bed4",
+      "gitBlobSha1": "30485b28907568140290e6fcb53caf8a72ffdad6",
+      "bytes": 1589,
       "reason": "selected"
     },
     {
@@ -335,101 +398,115 @@
       "reason": "selected"
     },
     {
-      "path": "shared/managed-agents-quickstarts/watchlist-scanner.md",
-      "sha256": "e67861c63b9d46b01c8d2784998b7f0de9a87aa6012b77127def1253c5ac13db",
-      "gitBlobSha1": "19c17c3fb14446afe0ffc1485d49268edc87bff9",
-      "bytes": 5642,
+      "path": "shared/managed-agents-quickstarts/video-explainer-maker.md",
+      "sha256": "6ab5bb49f95c09118ca4496e31750a77c669a92f13f9e7061d00592a47ca907e",
+      "gitBlobSha1": "6988448be9bc74d734f67d88c6246eea6a612c2e",
+      "bytes": 4736,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-scheduled-deployments.md",
-      "sha256": "3fdf7bd691b4f798149d7ebdb933dcee7d14d5d47dd6bf8196c41b819223175e",
-      "gitBlobSha1": "6a6fc063a04492e6158a848aab4dbba0b8859982",
-      "bytes": 9561,
+      "sha256": "cdae7a6e4be7fa05dac556d80851ee6aa5f092acdccef5c9e48547354be23137",
+      "gitBlobSha1": "e1feeb954e1254470dc3864bbe8a42b46caa9a9c",
+      "bytes": 10112,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-self-hosted-sandboxes.md",
-      "sha256": "a0c0d98ee1921ee5856a9fd1c02931d724c7b7ffffe17f72c85bc90190399085",
-      "gitBlobSha1": "6d00564d1275ace86cfa59fb5b6b42f361253502",
-      "bytes": 27926,
+      "sha256": "6338fcf4ff8d90e1630bb0b11f61b0460eaa3de1f0c9da8ec4050ea9d7c30595",
+      "gitBlobSha1": "3e2a55f1aac7103549b7568ab97ba366887732e4",
+      "bytes": 29642,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-tools.md",
-      "sha256": "9a9fd54ebb5e81eb0c6b7505f1cadc420fed5696cdab3e0080dd00ccf2e37b6f",
-      "gitBlobSha1": "f1cf836d38b89117275e8192795f8531e2290709",
-      "bytes": 37869,
+      "sha256": "c90b692b312a3440f83178930f80175a8db6e4ee10a5ee557d9d48d89a0405e1",
+      "gitBlobSha1": "d41c1ffc6f9eaf8f9d63b362811395bc1330b7f1",
+      "bytes": 39063,
       "reason": "selected"
     },
     {
       "path": "shared/managed-agents-webhooks.md",
-      "sha256": "38746f77a3ee971f9b1f7d47cec9e753131bf271fd795aed5c3da1764c9a6ac1",
-      "gitBlobSha1": "25f0592cdf26bed177b36e9e2579dea9676357fd",
-      "bytes": 11321,
+      "sha256": "dbced77607ee5692a06b9b2d091cfa050dc7464528a21d2efc35bbf1474d84d3",
+      "gitBlobSha1": "e0b312ffd5a90327fe66c45a9f659b47bf347249",
+      "bytes": 11336,
       "reason": "selected"
     },
     {
+      "path": "shared/message-threads.md",
+      "sha256": "22d86dd685ae13e1449a8b064e428753b7f4f3a7f885008d393754b05f2aea77",
+      "gitBlobSha1": "a166bef7eb24cbedc4c24adeae4b65e1152b82bf",
+      "bytes": 17895,
+      "reason": "dependency"
+    },
+    {
       "path": "shared/model-migration.md",
-      "sha256": "b4fe96362b865a28726ab877c966624d5bfc2f86ff9b34940a34e3f8b6fc034e",
-      "gitBlobSha1": "eb523e50ece3627c2d945b11a658d4536829353c",
-      "bytes": 346255,
+      "sha256": "2b0ed0341da1a497c56b6900d31d825b0620adbef94650957d6545e098ce39f7",
+      "gitBlobSha1": "e9c4b58b4ec406f1eb846d0db0553f491ebc087a",
+      "bytes": 399220,
       "reason": "dependency"
     },
     {
       "path": "shared/models.md",
-      "sha256": "c1af1f093d46fd58e50ef3e8e28d339650f333059bfc49a63d01d0175675161b",
-      "gitBlobSha1": "9dd5c7840d973be30c237b59aebe31182d2c55a5",
-      "bytes": 17502,
+      "sha256": "7019d38731cf15242e2ec27f91dc5ac59126bc4998337836315dab923e544b7f",
+      "gitBlobSha1": "0cb2445877e4e4f7899ce4b93265fa351a6a5f17",
+      "bytes": 20526,
       "reason": "selected"
     },
     {
+      "path": "shared/opentelemetry.md",
+      "sha256": "bf3dc65a7800d03ff8fc22f024ebfe8749c2b3d0f5b031d9c945cdb3d8594373",
+      "gitBlobSha1": "29853d2dd6a2c0b3639634909f42975ba760f072",
+      "bytes": 56083,
+      "reason": "dependency"
+    },
+    {
       "path": "shared/platform-availability.md",
-      "sha256": "607997bc16de403970cb32c1dc1fa63e68f7f02328728be59397e7cefb2efed4",
-      "gitBlobSha1": "61ad66dec946aeaba023a8c6cec74c20396e88a9",
-      "bytes": 7415,
+      "sha256": "dbffd25dd344bf3e03b23d2b0523e8da6f3de354d7b67d6a9003e4eaa022f137",
+      "gitBlobSha1": "c1172be36ac9f274b993d36f23c05b4d23007e8b",
+      "bytes": 13877,
       "reason": "selected"
     },
     {
       "path": "shared/preserved-thinking-migration.md",
-      "sha256": "29921d69fa8dc7e450e7bb793c9f59ae755262ccc933a52eb7116c207defb34c",
-      "gitBlobSha1": "4f2051849ad23e7878c14a88008b4b3a5c8e6a7b",
-      "bytes": 64049,
+      "sha256": "a79fde4b381ed2aba28130401fb83e78dc8f92b124610695c6a5a651aa16eca8",
+      "gitBlobSha1": "7897b2e68ca4a47b471c21dd16e6c49537e41fb1",
+      "bytes": 64209,
       "reason": "dependency"
     },
     {
       "path": "shared/preserved-thinking-migration/causes.md",
-      "sha256": "c2dbadb0439806863723e5ef7279d626d731d8179fd39293ff26d226b94d3694",
-      "gitBlobSha1": "f963b17494ac94c8ae06348f455db9470dd7ff6f",
-      "bytes": 39705,
+      "sha256": "3300282f21e76e7cdf7849671a5d7cedac09516b2e5f19219101f510f5e45832",
+      "gitBlobSha1": "ea5b3675ac7ff1506d1ea020a38d07ee4f16fa82",
+      "bytes": 48939,
       "reason": "dependency"
     },
     {
       "path": "shared/preserved-thinking-migration/drop_block_probe.py",
-      "sha256": "f23abb75bc079d835f57da7598ac5a1bee4318214ab803185feb94d8db8c4b88",
-      "gitBlobSha1": "95f6a5146abcb3f111676c71b8a89feb3efb0495",
-      "bytes": 66582,
+      "sha256": "e5af02bca8852ba007ba6ed6260c42bb5fd49f247a282f7c023c5cbd2d19fd06",
+      "gitBlobSha1": "bc8a8103bbc669c2a71f12c06ad05823573c44ec",
+      "bytes": 73802,
       "reason": "dependency"
     },
     {
       "path": "shared/preserved-thinking-migration/prefix_diff.py",
-      "sha256": "734934b81b5f26e9ed2f8f51f44fed6554233de4f37b22a8845ae4ffcb622ac0",
-      "gitBlobSha1": "cfa88044b45b4acb8b82044f51872f4f7e306c2f",
-      "bytes": 94008,
+      "sha256": "27d97148e6f507079c183c22d2d7c2ce3e8ccaab61ebd1fc8571e0ef8fb1c588",
+      "gitBlobSha1": "8781594c08b59d2b4be114bb85e8e927a0e87fee",
+      "bytes": 93951,
       "reason": "dependency"
     },
     {
       "path": "shared/prompt-audit.md",
-      "sha256": "1a50ec950f9c11bb4ad1a5032a26bb20cd52c9d358adf6add2cb1ceb1aaf6cc9",
-      "gitBlobSha1": "9f75ebb58a7dae16c860a97b5ffb2ade650356d0",
-      "bytes": 49344,
+      "sha256": "d30a3bbafe2c0f249793b1606dc75ebbe2f18fec9636cbda0d458903a41bd298",
+      "gitBlobSha1": "05aa6af7870d8f82d6322f8ab71eee3995f751a3",
+      "bytes": 96188,
       "reason": "dependency"
     },
     {
       "path": "shared/prompt-caching.md",
-      "sha256": "5800f883ff1babe24105e7e0e3fc7e9b03dfcce25bb2ccded4bb40d8c81d8464",
-      "gitBlobSha1": "3ac5a38dcbe407794dcad614476acce42e45b95d",
-      "bytes": 33116,
+      "sha256": "ffae709e30367b554b50f10d9004da51f5c2668d444a85ebea97ee2069b0ebbf",
+      "gitBlobSha1": "ec66b1c34f750aca31c75b9e0bddb1bcd4d62c3a",
+      "bytes": 34008,
       "reason": "dependency"
     },
     {
@@ -441,30 +518,23 @@
     },
     {
       "path": "shared/tool-use-concepts.md",
-      "sha256": "62293e7bb7763f7ae487d3b98ead6b733689b2fd7089784ad5859dd869a153f5",
-      "gitBlobSha1": "ed06b97d722c113f1f39ff1e2c94165e9f990b72",
-      "bytes": 44359,
+      "sha256": "e234d807b14ab985dcaf41b0d9dc6d5811185f74e57fcd81ca024bfa41de8af2",
+      "gitBlobSha1": "2bb41eebabb0f8960d633b6344ffde204fdb15c6",
+      "bytes": 53493,
       "reason": "dependency"
     },
     {
-      "path": "typescript/claude-api/README.md",
-      "sha256": "b2a01ccbaa0d4406e400bcd8efc033759af5d646a97aab744aee55bf07d6ab16",
-      "gitBlobSha1": "79b18031da6014fd4b305af159838f0a0cdddb18",
-      "bytes": 15833,
-      "reason": "dependency"
-    },
-    {
-      "path": "typescript/claude-api/tool-use.md",
-      "sha256": "d0c3e5da146c6da8a85ced14f964dc33de4c0153aa2748dee35c319752e8b725",
-      "gitBlobSha1": "1f5ead7da17b4b985886be1a496fcbd5c235c160",
-      "bytes": 24295,
+      "path": "shared/vision-coordinates.md",
+      "sha256": "0cec3e2a56576d1cef9d2986347ff30244893c205efb5729c74513e319b6e8b2",
+      "gitBlobSha1": "51aed26c63679cd42e6f8f08664e6501cf23d283",
+      "bytes": 3541,
       "reason": "dependency"
     },
     {
       "path": "typescript/managed-agents/README.md",
-      "sha256": "5daf6b0c6a443e1ae720b0a7343e061ebdbaeb751dd674f37f9abf9d12efc66f",
-      "gitBlobSha1": "e177acd6a47971d722f76d8c658b0260bf176b11",
-      "bytes": 14013,
+      "sha256": "1d8e3974cb45a8481ce6c235b4eb6b3f5aac294eadc2e2ae8a89ba5127f01d9d",
+      "gitBlobSha1": "6a9d2d7f1195c24a8b82bda437a3d24514f23bbd",
+      "bytes": 14089,
       "reason": "selected"
     }
   ]
